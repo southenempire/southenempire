@@ -1,7 +1,9 @@
 # Hi, I'm Southen 👋
 
 **Computer science student, builder and community lead from Port Harcourt, Nigeria.**
+
 🎓 B.S. Computer Science at Ignatius Ajuru University of Education (IAUE)
+
 I ship AI agents and on-chain apps, mostly on Solana: robo-advisors, oracles, guarded wallets and agent benchmarks. Most of them started at a hackathon and then kept going.
 
 [X @southen13](https://x.com/southen13) · [About me](https://unequaled-pasta-ab0.notion.site/Southen_-Builder-Writer-and-Community-Lead-2a66a3712fd3805eac84eab315c5dcc6)
