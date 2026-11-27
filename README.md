@@ -26,4 +26,4 @@ I ship AI agents and on-chain apps, mostly on Solana: robo-advisors, oracles, gu
 
 ## 🏆 Hackathons
 
-MLH · Colosseum · MagicBlock Blitz · Hummingbot Botcamp · Jupiter Campus Hackathon
+MLH · Colosseum · MagicBlock Blitz · Hummingbot Botcamp
