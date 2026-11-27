@@ -1,6 +1,7 @@
 # Hi, I'm Southen 👋
 
-**Builder, writer and community lead from Port Harcourt, Nigeria.**
+**Computer science student, builder and community lead from Port Harcourt, Nigeria.**
+🎓 B.S. Computer Science at Ignatius Ajuru University of Education (IAUE)
 I ship AI agents and on-chain apps, mostly on Solana: robo-advisors, oracles, guarded wallets and agent benchmarks. Most of them started at a hackathon and then kept going.
 
 [X @southen13](https://x.com/southen13) · [About me](https://unequaled-pasta-ab0.notion.site/Southen_-Builder-Writer-and-Community-Lead-2a66a3712fd3805eac84eab315c5dcc6)
@@ -26,4 +27,15 @@ I ship AI agents and on-chain apps, mostly on Solana: robo-advisors, oracles, gu
 
 ## 🏆 Hackathons
 
-MLH · Colosseum · MagicBlock Blitz · Hummingbot Botcamp
+**4x winner · 2 honorable mentions**
+
+| Result | Hackathon | Project |
+|---|---|---|
+| 🥇 Winner | Anything Hackathon | Lazy Chef |
+| 🥇 Winner | Eazo Hackathon | RapidAid |
+| 🥇 Winner | Eazo Hackathon | Spirit Grub |
+| 🥇 Winner | Eazo Hackathon | Vibe Match |
+| 🏅 Honorable mention | Solana Graveyard Hackathon | [Ouija](https://github.com/southenempire/ouija) |
+| 🏅 Honorable mention | Trynaohai Hackathon | SolBio |
+
+Also built at: MLH · Colosseum · MagicBlock Blitz · Hummingbot Botcamp
